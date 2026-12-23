@@ -1,0 +1,5 @@
+.env
+*.key
+agent.json
+state.json
+node_modules/

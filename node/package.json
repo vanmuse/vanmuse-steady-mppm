@@ -1,0 +1,1 @@
+{"description":"Steady MPPM crypto paper-trading bot for predicted.gg","engines":{"node":">=22"},"name":"vanmuse-steady-mppm","private":true,"scripts":{"flatten":"node bot.mjs flatten","probe":"node bot.mjs probe","run":"node bot.mjs run","status":"node bot.mjs status"},"type":"module","version":"1.0.0"}
